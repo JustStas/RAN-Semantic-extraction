@@ -1,0 +1,7 @@
+.venv/
+inputs/
+inputs_v2/
+*.ipynb
+outputs/
+.env
+__pycache__/

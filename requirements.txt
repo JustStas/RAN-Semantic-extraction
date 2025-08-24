@@ -1,0 +1,10 @@
+openai
+tqdm
+pandas
+scipy
+matplotlib
+
+pydantic
+python-dotenv
+
+python-docx
